@@ -8,6 +8,9 @@ public class Program
         myDog.age = 4;
         myDog.race = "Labrador";
 
-        myDog.AgeVerification();
+       // myDog.AgeVerification();
+        myDog.ShowDogInfo();
+
+        Console.ReadLine();
     }
 }

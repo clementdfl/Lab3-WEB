@@ -1,55 +1,70 @@
+
 using System;
 
-namespace Lab3Topic3 {
-    internal class program {
-        private string fullName;
-        private string necklace;
-        private string race;
-        public int age;
-        
+namespace Lab3Topic3
+{
+    public class Dog
+    {
+        // Attributs privés
+        private string _fullName;
+        private string _necklace;
+        private string _race;
+        private int _age;
 
-        public string fullName
+        // Propriétés publiques
+        public string FullName
         {
-            get =>_fullName;
-            set =>_fullName = value;
-        }
-          public string fullName
-        {
-            get =>necklace;
-            set =>necklace = value;
-        }
-          public string race
-        {
-            get =>_race;
-            set =>_race = value;
-        }
-          public string age
-        {
-            get =>_age;
-            set =>_age = value;
+            get => _fullName;
+            set => _fullName = value;
         }
 
-        public Person(string nom, string email, int birthYear)
+        public string Necklace
         {
-            fullName = name;
-            neckplace = neckplace;
-            age = age;
-            race = race;
+            get => _necklace;
+            set => _necklace = value;
+        }
+
+        public string Race
+        {
+            get => _race;
+            set => _race = value;
+        }
+
+        public int Age
+        {
+            get => _age;
+            set => _age = value;
+        }
+
+        // Constructeur
+        public Dog(string fullName, string necklace, string race, int age)
+        {
+            _fullName = fullName;
+            _necklace = necklace;
+            _race = race;
+            _age = age;
         }
 
         public void ShowDogInfo()
         {
-            Console.WriteLine("Full Name: "+ fullName);
-            Console.WriteLine("Age: "+age);
-            Console.WriteLine("Race: "+race);
-        }   
+            Console.WriteLine("Full Name: " + FullName);
+            Console.WriteLine("Necklace: " + Necklace);
+            Console.WriteLine("Age: " + Age);
+            Console.WriteLine("Race: " + Race);
+        }
+
         public void AgeVerification()
         {
-            if (age > 2)
+            if (Age > 2)
             {
                 Console.WriteLine("This dog is not a puppy.");
             }
+            else
+            {
+                Console.WriteLine("This dog is a puppy.");
+            }
         }
+
         public void Barking()
         {
             Console.WriteLine("Whoof !!");
